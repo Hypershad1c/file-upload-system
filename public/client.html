@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Client Downloads</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>File Downloads</h1>
+            <p>Browse and download available files</p>
+            <nav>
+                <a href="/" class="btn btn-secondary">Home</a>
+                <a href="/admin" class="btn btn-outline">Admin Panel</a>
+            </nav>
+        </header>
+        
+        <div class="search-section">
+            <div class="search-box">
+                <input type="text" id="searchInput" placeholder="Search files..." class="search-input">
+                <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <circle cx="11" cy="11" r="8"></circle>
+                    <path d="m21 21-4.35-4.35"></path>
+                </svg>
+            </div>
+        </div>
+        
+        <div class="files-section">
+            <div class="files-header">
+                <h2>Available Files</h2>
+                <div class="file-count" id="fileCount">0 files</div>
+            </div>
+            
+            <div class="files-grid" id="filesGrid">
+                <div class="loading">Loading files...</div>
+            </div>
+        </div>
+    </div>
+    
+    <script src="client.js"></script>
+</body>
+</html>
+
